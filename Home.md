@@ -1,1 +1,1 @@
-Welcome to the Chromaseq wiki!
+New features and bug fixes in the development version
