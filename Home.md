@@ -1,1 +1,1 @@
-New features and bug fixes in the development version
+[New features and bug fixes in the development version](https://github.com/MesquiteProject/Chromaseq/wiki/New-features-and-bug-fixes-in-the-development-version)
